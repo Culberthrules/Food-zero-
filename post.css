@@ -1,0 +1,158 @@
+/* * Global styles */
+
+@font-face {
+    font-family: "Lato";
+    src: url("./Lato/Lato-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Rufina";
+    src: url("./Rufina/Rufina-Bold.ttf");
+    font-weight: bold;
+}
+
+body {
+    margin: 0;
+}
+
+.btn {
+    font-family: "Rufina";
+    height: 4rem;
+    /* 4 * 16 = 64px */
+    font-size: 1.5rem;
+    color: white;
+    padding-right: 2.5rem;
+    padding-left: 2.5rem;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.btn.clear {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+
+
+/* * Header styles */
+.page-header {
+    background-image: url("post-header.png");
+    padding: 1rem 5rem 8rem 5rem;
+    color: white;
+    background-size: cover;
+}
+
+.page-header .navbar,
+.navbar .left,
+.navbar .right {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 5rem;
+    /* 24px to rem:
+    24 / 16 = 1.5rem*/
+}
+
+.navbar .nav-menu {
+    width: 3rem;
+    height: auto;
+}
+
+
+.navbar .left {
+    width: 20%;
+    margin-top: 3rem;
+}
+
+.navbar .logo {
+    height: 5rem;
+}
+
+.navbar .right {
+    width: 25%;
+    margin-top: 2rem;
+}
+
+.navbar .right .phone {
+    font-family: "Lato";
+    font-size: 1.2rem;
+}
+
+
+
+
+
+/* Footer starts */
+footer{
+    background-color: #233000;
+    color: white;
+}
+
+.contact-container{
+    padding: 5rem 8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.contact-container .left, .contact-container .middle{
+    width: 15%;
+}.contact-container .right{
+    width: 50%;
+}
+
+
+.left .footer-title {
+    font-family: "Rufina";
+    font-size: 3.5rem;
+}
+
+
+.contact-container .footer-subtitle{
+    font-family: "Rufina";
+    font-size: 1.8rem;
+}
+
+.contact-container .middle p{
+    font-family: "Lato";
+    font-size: 0.9rem;
+    line-height: 1.2rem;
+}
+
+.contact-container .newsletter-container input{
+    width: 55%;
+    height: 4rem;
+    border: 2px solid white;
+    background-color: #233000;
+    padding-left: 2rem;
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.btn.secondary{
+    border: none;
+    background-color: #5E6600;
+}
+
+.newsletter-info{
+    font-family: "Lato";
+    font-size: 0.8rem;
+}
+
+.copyright-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4rem 8rem 5rem 8rem;
+    font-family: "Lato";
+    border-top: 2px dashed white;
+    font-family: "Lato";
+    font-size: 1.2rem;
+}
+
+.socials-container{
+    width: 12rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
